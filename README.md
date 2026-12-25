@@ -10,6 +10,7 @@ Probability and Statistics • Geometric Methods • Bayesian Analysis • Machi
 
 I maintain:
 
+- BlackRo: https://github.com/juanitorduz/blackro
 - NumPyro Forecast: https://github.com/juanitorduz/numpyro_forecast
 
 Core contributor:
